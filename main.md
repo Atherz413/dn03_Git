@@ -1,3 +1,4 @@
 main
-add (b)
 add (c)
+add (b)
+add (d)
